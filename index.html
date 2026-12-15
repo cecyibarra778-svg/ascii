@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Obra ASCII</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/15.1.22/Tone.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <figure class="artwork" aria-label="Obra ASCII original">
+        <img id="original-artwork" src="CC.jpg" alt="Obra ASCII en blanco y negro">
+        <canvas id="hover-overlay" aria-hidden="true"></canvas>
+        <canvas id="keyboard-overlay" aria-hidden="true"></canvas>
+        <div id="click-effects" aria-hidden="true"></div>
+      </figure>
+      <section class="sound-controls" aria-label="Controles de audio">
+        <p class="signature">@es.inmarcesible</p>
+        <label class="audio-control" for="volume-control">
+          Volumen
+          <span aria-hidden="true">-</span>
+          <input id="volume-control" type="range" min="0" max="100" value="35">
+          <span aria-hidden="true">+</span>
+          <output id="volume-value" for="volume-control" class="visually-hidden">35%</output>
+        </label>
+      </section>
+    </main>
+  </body>
+</html>
